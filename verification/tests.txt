@@ -1,0 +1,27 @@
+....................                                                     [100%]
+
+---------- coverage: platform linux, python 3.11.18-final-0 ----------
+Name                                    Stmts   Miss  Cover   Missing
+---------------------------------------------------------------------
+src/agentops_hq/__init__.py                 0      0   100%
+src/agentops_hq/adapters.py                 3      0   100%
+src/agentops_hq/agents/__init__.py          0      0   100%
+src/agentops_hq/agents/auditor.py          37      0   100%
+src/agentops_hq/agents/budget.py           81      1    99%   48
+src/agentops_hq/agents/onboarding.py       23      1    96%   11
+src/agentops_hq/agents/performance.py      29      0   100%
+src/agentops_hq/agents/retirement.py       37      2    95%   45, 52
+src/agentops_hq/cli.py                     70      0   100%
+src/agentops_hq/logging_config.py           4      0   100%
+src/agentops_hq/models.py                  26      0   100%
+src/agentops_hq/orchestrator.py            22      0   100%
+src/agentops_hq/policy.py                  39      0   100%
+src/agentops_hq/registry.py                26      1    96%   21
+src/agentops_hq/reporting.py               25      0   100%
+src/agentops_hq/simulator.py               52      0   100%
+src/agentops_hq/storage.py                 57      0   100%
+---------------------------------------------------------------------
+TOTAL                                     531      5    99%
+
+Required test coverage of 90% reached. Total coverage: 99.06%
+20 passed in 6.90s

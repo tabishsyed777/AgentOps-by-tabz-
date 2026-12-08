@@ -1,0 +1,53 @@
+{
+  "roles": {
+    "analyst": {
+      "lookup": [
+        "read"
+      ]
+    }
+  },
+  "risky": [
+    "delete",
+    "payment",
+    "external_send"
+  ],
+  "weights": {
+    "accuracy": 30,
+    "cost": 20,
+    "speed": 15,
+    "reliability": 20,
+    "compliance": 15
+  },
+  "windows": [
+    1,
+    7,
+    30
+  ],
+  "min_samples": 10,
+  "medium_samples": 30,
+  "high_samples": 100,
+  "cost_target": 100,
+  "latency_target": 100,
+  "soft_percent": 80,
+  "spike_factor": 3,
+  "spike_history": 5,
+  "failure_streak": 3,
+  "probation_drop": 10,
+  "retrain_below": 75,
+  "replace_below": 50,
+  "retire_findings": 5,
+  "team_daily": 200000,
+  "team_monthly": 4000000,
+  "company_daily": 1000000,
+  "company_monthly": 20000000,
+  "clock_skew_seconds": 300,
+  "severity": {
+    "tool_scope": "high",
+    "permission": "high",
+    "risky": "high",
+    "spend_spike": "high",
+    "unverifiable": "medium",
+    "failures": "medium",
+    "clock_skew": "medium"
+  }
+}

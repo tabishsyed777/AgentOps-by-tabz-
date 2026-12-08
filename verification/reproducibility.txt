@@ -1,0 +1,2 @@
+PASS: two independent 36-agent, 60-day simulations, seed 42. All 9456 event rows and both complete reports match.
+Chain head: a0465ffba262718e27650b53202635ad3d511ca215e38e08cc2697ec298bad01

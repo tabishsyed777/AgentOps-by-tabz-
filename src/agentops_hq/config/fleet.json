@@ -1,0 +1,14 @@
+{
+  "agents": 36,
+  "days": 60,
+  "start": 1704067200,
+  "seed": 42,
+  "profiles": [
+    "good",
+    "slow",
+    "expensive",
+    "error_prone",
+    "rogue",
+    "degrading"
+  ]
+}

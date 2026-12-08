@@ -1,0 +1,6 @@
+All checks passed!
+All done! ✨ 🍰 ✨
+22 files would be left unchanged.
+Success: no issues found in 17 source files
+PASS: inspected 17 source modules for eval/exec and unsafe serialization imports; checked source, tests and examples for secret and personal-path patterns.
+Vulture 2.14, minimum confidence 100: exit 0
