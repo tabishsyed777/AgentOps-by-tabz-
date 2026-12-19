@@ -101,3 +101,40 @@ The trusted local operator controls the database and identities. The hash chain 
 ## Roadmap only
 
 Real LangChain, OpenAI and Anthropic adapters; web dashboard; Slack alerts; reinforcement-learning policy tuning for Budget and Retirement.
+
+---
+
+## Project Overview
+
+| Attribute | Details |
+| --- | --- |
+| **Repository** | `AgentOps-by-tabz-` |
+| **Status** | Active repository |
+| **Files (tracked scope)** | 72 |
+| **Primary Languages** | Python (23), SQL (1) |
+| **Tests** | Included |
+| **CI / Workflows** | Not configured |
+| **License** | Present (`LICENSE`) |
+
+## Repository Structure
+
+| Path | Type | Files | Purpose |
+| --- | --- | ---: | --- |
+| `examples/` | Directory | 3 | Example inputs and usage demos |
+| `src/` | Directory | 26 | Core source code |
+| `tests/` | Directory | 5 | Automated test suite |
+| `verification/` | Directory | 7 | Project directory |
+| `wheelhouse/` | Directory | 25 | Project directory |
+| `.gitignore` | File | 1 | Git ignore rules |
+| `LICENSE` | File | 1 | License terms |
+| `pyproject.toml` | File | 1 | Python project configuration and dependencies |
+| `README.md` | File | 1 | Project documentation |
+| `requirements-dev.txt` | File | 1 | Project file |
+| `requirements.txt` | File | 1 | Python dependency manifest |
+
+## Quick Reference Commands
+
+| Task | Command |
+| --- | --- |
+| **Install (editable)** | `pip install -e .` |
+| **Run tests** | `pytest` or `python3 -m unittest discover -s tests` |
